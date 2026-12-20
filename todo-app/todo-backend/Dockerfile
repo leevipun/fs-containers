@@ -7,8 +7,8 @@ RUN npm ci
 
 COPY . .
 
-ENV PORT=3000
+ENV NODE_ENV=production
 
-CMD ["npm", "run", "dev"]
+CMD ["npm", "start"]
 
 ## docker run --rm --name todo-backend -p 3000:3000 todo-backend

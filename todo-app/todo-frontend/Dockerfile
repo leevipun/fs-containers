@@ -8,7 +8,7 @@ COPY . .
 RUN npm test
 
 FROM test AS build
-ENV VITE_BACKEND_URL=http://localhost:3000
+ENV VITE_BACKEND_URL=/api
 RUN npm run build
 
 FROM node:24-alpine
